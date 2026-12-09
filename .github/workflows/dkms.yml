@@ -75,7 +75,7 @@ jobs:
       - name: Set up QEMU (Ubuntu)
         run: |
           sudo apt-get update -q
-          sudo apt-get install -yq binfmt-support qemu-user-static
+          sudo apt-get install -yq binfmt-support qemu-user-binfmt-hwe
 
       - name: Set up Docker Buildx
         uses: docker/setup-buildx-action@v4
